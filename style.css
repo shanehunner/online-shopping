@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+
+/* Navbar */
+
+.navbar {
+    padding: 15px 0;
+}
+
+.cart-btn {
+    background: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+}
+
+#cartCount {
+    background: #0d6efd;
+    color: white;
+    padding: 2px 7px;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    background: #f2f6ff;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.hero h1 span {
+    color: #0d6efd;
+}
+
+.hero p {
+    color: #666;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 20px 0 30px;
+}
+
+.hero-icon {
+    font-size: 180px;
+    color: #0d6efd;
+}
+
+
+/* Products */
+
+.products {
+    padding: 90px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section-text {
+    text-align: center;
+    color: #777;
+    margin-bottom: 45px;
+}
+
+.product-card {
+    height: 100%;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #ddd;
+}
+
+.product-image {
+    height: 180px;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image i {
+    font-size: 65px;
+    color: #0d6efd;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.product-info h5 {
+    color: #0d6efd;
+    margin: 15px 0;
+}
+
+
+/* About */
+
+.about {
+    padding: 90px 0;
+    background: #f8f9fa;
+}
+
+.feature-icon {
+    font-size: 45px;
+    color: #0d6efd;
+    margin-bottom: 15px;
+}
+
+.about p {
+    color: #777;
+}
+
+
+/* Contact */
+
+.contact {
+    padding: 90px 0;
+}
+
+.contact form {
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.contact label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 500;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+}
+
+.contact small {
+    display: block;
+    color: #dc3545;
+    margin-top: 5px;
+}
+
+#success {
+    color: green;
+    margin-top: 15px;
+}
+
+
+/* Footer */
+
+footer {
+    background: #212529;
+    color: white;
+    padding: 35px 0;
+}
+
+footer p {
+    color: #aaa;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-icon {
+        font-size: 120px;
+        margin-top: 40px;
+    }
+
+    .products,
+    .about,
+    .contact {
+        padding: 60px 20px;
+    }
+
+}
